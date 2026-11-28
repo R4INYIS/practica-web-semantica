@@ -36,3 +36,10 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - El script `tools/cities_dataset.py` extrae de `data/airports_europe.csv` los municipios y sus códigos de país y región.
 - Se descartan los municipios sin nombre y se conserva una fila por combinación de municipio, país y región.
 - El catálogo resultante contiene 560 combinaciones únicas y se guarda en `data/cities_europe.csv`.
+
+### Filtrado de vuelos por aeropuertos europeos
+
+- El script `tools/filter_european_flights.py` normaliza los códigos de origen y destino y conserva los vuelos cuyos dos aeropuertos figuran en `data/airports_europe.csv`.
+- Se guardan 12 CSV mensuales y el catálogo `routes_europe_2025.csv` en `data/flights_europe_2025/`.
+- Se conservan 4.344.736 vuelos y 36.327 rutas únicas. Se descartan 1.234.024 vuelos y 50.601 rutas.
+- El registro `logs/filtered_european_flights.log` recoge los recuentos por mes y los totales.
