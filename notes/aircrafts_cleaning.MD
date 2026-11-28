@@ -1,0 +1,1 @@
+Se ha decidido mantener el modelo de avión con mayor capacidad cuando dos modelos coincidían en su código "aircraft_type". Somos conscientes que podría generar un sesgo en los datos, pero creemos que es la mejor solución dado que el calculo de medianas, medias u otras operaciones estádisticas pueden verse afectadas por datos anormalmente reducidos.

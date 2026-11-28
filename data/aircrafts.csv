@@ -1,0 +1,245 @@
+aircraft_type,manufacturer,model,body_type,max_seats
+A388,Airbus,A380-861,Wide,853
+B744,Boeing,747-481,Wide,660
+B748,Boeing,747-830,Wide,605
+B743,Boeing,747-346SR,Wide,584
+B77W,Boeing,777-312ER,Wide,550
+B773,Boeing,777-31H,Wide,550
+B742,Boeing,747-270C,Wide,550
+B779,Boeing,777-9,Wide,484
+A35K,Airbus,A350-1041,Wide,480
+A339,Airbus,A330-941,Wide,460
+B772,Boeing,777-212,Wide,440
+B77L,Boeing,777-21HLR,Wide,440
+A333,Airbus,A330-343X,Wide,440
+B78X,Boeing,787 10 Dreamliner,Wide,440
+A346,Airbus,A340-642,Wide,440
+A359,Airbus,A350-941,Wide,440
+B741,Boeing,747-131,Wide,440
+B764,Boeing,767-4FSER,Wide,409
+A332,Airbus Defence and Space,A330-243MRTT,Wide,406
+B789,Boeing,787-9 Dreamliner,Wide,406
+A338,Airbus,A330-841N,Wide,406
+B74S,Boeing,747-SP27,Wide,400
+DC10,McDonnell Douglas,DC-10-40,Wide,399
+A343,Airbus,A340-312X,Wide,375
+A345,Airbus,A340-542,Wide,375
+A342,Airbus,A340-211,Wide,375
+B788,Boeing,787-8,Wide,359
+A30B,Airbus,A300B2-203,Wide,345
+A306,Airbus,A300B4-603,Wide,345
+MD11,McDonnell Douglas,MD-11F,Wide,298
+B753,Boeing,757-33N,Narrow,295
+B763,Boeing,767-323ER,Wide,290
+B762,Boeing,767-205,Wide,245
+A310,Airbus,A310-304,Wide,243
+A21N,Airbus,A321-253NX,Narrow,240
+B752,Boeing,757-224,Narrow,239
+A20N,Airbus,A320-251NSL,Narrow,230
+A320,Airbus,A320-232WL,Narrow,230
+B3JM,Boeing,737 MAX 10,Narrow,230
+B739,Boeing,737-990ER,Narrow,220
+A321,Airbus,A321-213SL,Narrow,220
+B39M,Boeing,737 MAX 9,Narrow,220
+T204,Tupolev,Tu-204-SE,Narrow,215
+B38M,Boeing,737 MAX 8,Narrow,200
+L101,Lockheed,L-1011 Tristar,Wide,200
+B703,Boeing,707-3J9C,Narrow,194
+B738,Boeing,737-8ZS,Narrow,189
+DC87,McDonnell Douglas,DC-8-73CF,Regional,189
+DC86,McDonnell Douglas,DC-8-63F,Regional,189
+B701,Boeing,707-138B,Narrow,189
+B734,Boeing,737-4B7,Narrow,188
+T154,Tupolev,Tu-154M-LK-1,Narrow,180
+MD87,McDonnell Douglas,MD-87,Narrow,172
+MD82,McDonnell Douglas,MD-82,Narrow,172
+MD83,McDonnell Douglas,MD-83,Narrow,172
+MD88,McDonnell Douglas,MD-88,Narrow,172
+MD81,McDonnell Douglas,MD-81,Narrow,172
+B37M,Boeing,737 MAX 7,Narrow,172
+A319,Airbus,ACJ319-115SL,Narrow,160
+BCS3,Airbus,A220-300,Narrow,160
+MD90,McDonnell Douglas,MD-90-30,Regional,158
+A19N,Airbus,A319-171NSL,Narrow,156
+B722,Boeing,727-230,Narrow,155
+B721,Boeing,727-23,Narrow,155
+B737,Boeing,737-7GV,Narrow,149
+B733,Boeing,737-301,Narrow,149
+B736,Boeing,737-66N,Narrow,149
+E737,Boeing,737-7ES Peace Eye,Narrow,149
+B735,Boeing,737-53S,Narrow,145
+B732,Boeing,737-209,Narrow,136
+DC95,McDonnell Douglas,DC-9-51,Regional,135
+BCS1,Airbus,A220-100,Narrow,135
+B712,Boeing,717-2BL,Narrow,134
+A318,Airbus,A318-112,Narrow,132
+B720,Boeing,720-023B,Narrow,125
+E195,Embraer,195LR,Narrow,124
+E190,Embraer,VC-2,Regional,124
+YK42,Yakovlev,Yak-42,Narrow,120
+E295,Embraer,E195-E2,Regional,118
+DC93,McDonnell Douglas,DC-9-32,Regional,115
+RJ1H,Avro,RJ-100 Avroliner,Narrow,112
+B463,British Aerospace,BAe 146-300,Narrow,112
+B462,British Aerospace,BAe 146-200A,Narrow,108
+CONI,Lockheed,L-1049H-82 Super Constellation,Narrow,106
+E290,Embraer,E190-E2,Regional,106
+DC7,Douglas,DC-7,Regional,105
+CRJX,Bombardier,CRJ-1000 NG,Regional,104
+RJ85,Avro,RJ-85 Avroliner,Narrow,100
+A178,Antonov,An-178,Regional,99
+A158,Antonov,An-158,Regional,99
+L188,Lockheed,L-188A Electra,Narrow,98
+CRJ9,Bombardier,CRJ-900LR NG,Regional,90
+DC91,McDonnell Douglas,DC-9-15RC,Regional,90
+DH8A,De Havilland Canada,CC-142,Regional,90
+DH8C,De Havilland Canada,RO-6A,Narrow,90
+DC6,Douglas,DC-6B,Regional,89
+E75S,Embraer,E175STD,Regional,86
+E75L,Embraer,E175LL,Regional,86
+T134,Tupolev,Tu-134AK-3,Narrow,84
+RJ70,Avro,RJ-70 Avroliner,Narrow,82
+B461,British Aerospace,BAe 146-100,Narrow,82
+E170,Embraer,E170LR,Regional,78
+CRJ7,Bombardier,CRJ-702ER,Regional,78
+DH8D,De Havilland Canada,DHC-8-402 Dash 8,Narrow,78
+AT76,ATR,72-600,Narrow,78
+AT75,ATR,72-500,Narrow,74
+AT73,ATR,72-212,Narrow,74
+AT72,ATR,72-201,Narrow,74
+A148,Antonov,An-148-100,Regional,70
+A748,Hawker Siddeley,HS.748 2B/FAA,Narrow,58
+DHC7,De Havilland Canada,DHC-7-110 Dash 7,Narrow,54
+A140,Antonov,An-140-100,Regional,52
+CN35,Airbus Defence and Space,CN235-200,Regional,51
+E145,Embraer,ERJ-145MP,Regional,50
+CRJ1,Bombardier,CRJ-100,Regional,50
+E45X,Embraer,ERJ-145XR,Regional,50
+AN24,Antonov,An-24B,Regional,50
+E35L,Embraer,VC-99B,Regional,50
+E135,Embraer,VC-99C,Regional,50
+AT44,ATR,42-400MP,Narrow,48
+AT43,ATR,42-320,Narrow,48
+AT46,ATR,42-600,Narrow,48
+AT45,ATR,42-500,Narrow,48
+DC4,Douglas,DC-4,Regional,44
+AN26,Antonov,An-26BRL,Regional,40
+DH8B,De Havilland Canada,DHC-8-202 Dash 8,Narrow,39
+E120,Embraer,EMB-120ER,Regional,34
+J328,Dornier,Do 328-300QC,Regional,33
+D328,Dornier,Do 328-130,Regional,33
+YK40,Yakovlev,Yak-40,Regional,32
+DC3,Douglas,DC-3,Regional,32
+DC3T,Douglas,DC-3C-TP,Regional,32
+CL60,Bombardier,Challenger 600S,Regional,30
+JS41,British Aerospace,BAe-4112 Jetstream 41,Regional,29
+AN38,Antonov,An-38-100,Regional,27
+L18,Lockheed,L-18-56 Lodestar,Regional,26
+G159,Grumman,G-159 Gulfstream I,Regional,24
+AN30,Antonov,An-30D,Regional,23
+E110,Embraer,EMB-110 P2,Regional,21
+DHC6,De Havilland Canada,DHC-6-320 Twin Otter,Regional,20
+D228,Dornier,Do 228-212,Regional,20
+GLF2,Grumman,G-1159B Gulfstream IIB,Regional,19
+JS32,British Aerospace,BAe-3217 Jetstream 32,Regional,19
+B190,Beechcraft,1900C-1,Regional,19
+JS31,British Aerospace,BAe-3101 Jetstream 31,Regional,19
+GLEX,Bombardier,Global Express,Regional,19
+GL7T,Bombardier,Global 7500,Regional,19
+BE99,Beechcraft,C99 Commuter,Regional,16
+FA5X,Dassault,Falcon 5X,Regional,16
+CRJ2,Bombardier,Challenger 850,Regional,16
+H25C,British Aerospace,BAe 125-1000,Regional,15
+H25B,British Aerospace,BAe 125-800B,Regional,15
+P3,Lockheed,CP-140 Aurora,Regional,15
+HERN,De Havilland,DH-114 Heron 2X,Regional,14
+E550,Embraer,EMB-550 Legacy 500,Regional,14
+D28D,Dornier,Do 28D-1 Skyservant,Regional,13
+DO28,Dornier,Do 28B-1,Regional,13
+D28T,Dornier,Do 28 G92 Turbo Skyservant,Regional,13
+BE20,Beechcraft,A200C King Air,Regional,13
+GL5T,Bombardier,Global 5000,Regional,13
+E55P,Embraer,EMB-505 Phenom 300,Regional,12
+C441,Cessna,441 Conquest II,Regional,12
+C700,Cessna,700 Citation Longitude,Regional,12
+C560,Cessna,UC-35B Citation,Regional,11
+C680,Cessna,680 Citation Sovereign,Regional,11
+E545,Embraer,EMB-545 Legacy 450,Regional,11
+BE30,Beechcraft,300 King Air,Regional,11
+PC12,Pilatus,PC-12,Regional,11
+C56X,Cessna,560 Citation XLS,Regional,11
+BE18,Beechcraft,H18 Twin Beech,Regional,11
+C25C,Cessna,525C CitationJet CJ4,Regional,10
+PC6T,Pilatus,PC-6/B2-H2M Turbo Porter,Regional,10
+BE9L,Beechcraft,B90 King Air,Regional,10
+PC6P,Pilatus,PC-6 Porter,Regional,10
+DH84,De Havilland,DH-84 Dragon,Regional,10
+LJ55,Learjet,55ER,Regional,10
+L29A,Lockheed,L-1329 Jetstar,Regional,10
+U16,Grumman,HU-16E Albatross,Regional,10
+LJ45,Learjet,45,Regional,9
+C525,Cessna,525 CitationJet,Regional,9
+BE40,Beechcraft,Hawker 400XP,Regional,9
+PAY3,Piper,PA-42-720R Cheyenne IIIA,Regional,9
+PAY4,Piper,PA-42-1000 Cheyenne IV,Regional,9
+L29B,Lockheed,L-1329 Jetstar II,Regional,9
+C25B,Cessna,525B Citationjet CJ3,Regional,9
+C25A,Cessna,525A CitationJet CJ2+,Regional,9
+BE9T,Beechcraft,F90-1 King Air,Regional,9
+A270,Aero Vodochody,Ae 270 Ibis,Regional,9
+LJ75,Learjet,75,Regional,9
+C68A,Cessna,680A Citation Latitude,Regional,9
+C650,Cessna,650 Citation VII,Regional,9
+CL35,Bombardier,Challenger 350,Regional,9
+CL30,Bombardier,Challenger 300,Regional,9
+BE65,Beechcraft,65 Queen Air,Regional,9
+BE80,Beechcraft,65-80 Queen Air,Regional,9
+C550,Cessna,550 Citation II,Regional,8
+C55B,Cessna,550B Citation Bravo,Regional,8
+C425,Cessna,425 Corsair,Regional,8
+C551,Cessna,551 Citation II/SP,Regional,8
+LJ60,Learjet,60XR,Regional,8
+DOVE,De Havilland,DH-104 Dove 6,Regional,8
+LJ31,Learjet,31,Regional,8
+C404,Cessna,404 Titan,Regional,8
+DHA3,De Havilland Canada,DHA-3 Drover Mk.2,Regional,8
+LJ35,Learjet,35,Regional,8
+FA7X,Dassault,Falcon 7X,Regional,8
+LJ25,Learjet,25G,Regional,8
+PC24,Pilatus,PC-24,Regional,8
+C501,Cessna,501 Citation I/SP,Regional,8
+E50P,Embraer,EMB-500 Phenom 100EV,Regional,8
+FA8X,Dassault,Falcon 8X,Regional,8
+PA31,Piper,PA-31-310 Navajo B,Regional,7
+BE10,Beechcraft,100 King Air,Regional,7
+LJ40,Learjet,40,Regional,7
+C500,Cessna,500 Citation I,Regional,7
+BE58,Beechcraft,58PA Baron,Regional,6
+BE56,Beechcraft,56TC Turbo Baron,Regional,6
+F2TH,Dassault,Falcon 2000,Regional,6
+C303,Cessna,T303 Crusader,Regional,6
+B58T,Beechcraft,58P Pressurized Baron,Regional,6
+LJ24,Learjet,24XR,Regional,6
+BE24,Beechcraft,B24R Sierra,Regional,6
+BE55,Beechcraft,D55 Baron,Regional,6
+PAT4,Piper,PA-31T3 Cheyenne,Regional,6
+PAY2,Piper,PA-31T2-620 Cheyenne IIXL,Regional,6
+C421,Cessna,421A Golden Eagle,Regional,6
+PAY1,Piper,PA-31T1-500 Cheyenne I,Regional,6
+BE33,Beechcraft,E33 Bonanza,Regional,6
+A500,Adam,A500,Regional,6
+BE35,Beechcraft,B35 Bonanza,Regional,5
+BE36,Beechcraft,B36TC Bonanza,Regional,5
+BE60,Beechcraft,A60 Duke,Regional,5
+BE50,Beechcraft,F50 Twin Bonanza,Regional,5
+C510,Cessna,510 Citation Mustang,Regional,5
+BE95,Beechcraft,D95A Travel Air,Regional,4
+BE4W,Nextant Aerospace,Nextant 400XT,Regional,4
+AC52,Aero Commander,520,Regional,4
+C25M,Cessna,525 Citation M2,Regional,4
+M20P,Mooney,M20A Mark 20,Regional,4
+C30J,Lockheed Martin,LM-100J FireHerc,Regional,4
+AC50,Aero Commander,500,Regional,4
+ATP,British Aerospace,ATP,Narrow,2
+ST75,Boeing-Stearman,IB75A,Regional,2
+A9,IMCO,Callair A-9A,Regional,1

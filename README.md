@@ -16,3 +16,10 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - Los vuelos conservados se exportan a 12 CSV mensuales en `data/flights/`.
 - Se guardan 86.928 rutas únicas por origen y destino en `data/flights/routes_2025.csv`.
 - El registro `logs/filtered_flights.log` recoge los descartes por mes y el total de 10.688.333.
+
+### Limpieza del catálogo de aeronaves
+
+- El script `tools/clean_aircrafts.py` normaliza los códigos de tipo y descarta registros sin código o sin un número de plazas superior a cero.
+- Se conservan los modelos comerciales de pasajeros de las categorías regional, fuselaje estrecho y fuselaje ancho.
+- Si varios modelos comparten código de tipo, se conserva el de mayor capacidad.
+- A partir de 3.741 registros se obtienen 244 tipos únicos, guardados en `data/aircrafts.csv`.

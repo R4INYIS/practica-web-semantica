@@ -1,0 +1,13 @@
+Registros originales: 3741
+Modelos únicos: 244
+     aircraft_type manufacturer      model body_type  max_seats
+1714          A388       Airbus   A380-861      Wide        853
+1086          B744       Boeing    747-481      Wide        660
+1108          B748       Boeing    747-830      Wide        605
+1046          B743       Boeing  747-346SR      Wide        584
+1405          B77W       Boeing  777-312ER      Wide        550
+1408          B773       Boeing    777-31H      Wide        550
+1036          B742       Boeing   747-270C      Wide        550
+1449          B779       Boeing      777-9      Wide        484
+1704          A35K       Airbus  A350-1041      Wide        480
+1687          A339       Airbus   A330-941      Wide        460
