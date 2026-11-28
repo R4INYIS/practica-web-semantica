@@ -1,0 +1,26 @@
+flight_list_202501.parquet 335294 vuelos, 700794 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202502.parquet 361682 vuelos, 704659 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202503.parquet 423943 vuelos, 812089 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202504.parquet 460108 vuelos, 891867 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202505.parquet 511599 vuelos, 1006568 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202506.parquet 557455 vuelos, 1017016 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202507.parquet 562616 vuelos, 1099739 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202508.parquet 535215 vuelos, 1038502 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202509.parquet 535738 vuelos, 1001045 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202510.parquet 488094 vuelos, 920872 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202511.parquet 394227 vuelos, 740488 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+flight_list_202512.parquet 412789 vuelos, 754694 registros descartados
+['id', 'dof', 'adep', 'ades', 'typecode']
+Total de rutas únicas: 86928
+Total de registros descartados: 10688333

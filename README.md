@@ -9,3 +9,10 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - Se incorporan los 12 archivos mensuales de la lista de vuelos de EUROCONTROL, de enero a diciembre de 2025.
 - Los archivos originales se guardan en formato Parquet en `data/original_datasets/flights/`.
 - El script `tools/download_flights_datasets.py` automatiza la descarga.
+
+### Filtrado y conversión de vuelos
+
+- El script `tools/filter_flights.py` descarta los vuelos sin aeropuerto de origen o destino y los que tienen el mismo aeropuerto en ambos campos.
+- Los vuelos conservados se exportan a 12 CSV mensuales en `data/flights/`.
+- Se guardan 86.928 rutas únicas por origen y destino en `data/flights/routes_2025.csv`.
+- El registro `logs/filtered_flights.log` recoge los descartes por mes y el total de 10.688.333.
