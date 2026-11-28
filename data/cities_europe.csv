@@ -1,0 +1,561 @@
+municipality,iso_country,iso_region
+Rinas,AL,AL-02
+Feldkirchen bei Graz,AT,AT-6
+Innsbruck,AT,AT-7
+Klagenfurt am Wörthersee,AT,AT-2
+Linz,AT,AT-4
+Salzburg,AT,AT-5
+Vienna,AT,AT-9
+Mahovljani,BA,BA-SRP
+Mostar,BA,BA-BIH
+Sarajevo,BA,BA-BIH
+Dubrave Gornje,BA,BA-BIH
+Antwerp,BE,BE-VAN
+Zaventem,BE,BE-VBR
+Charleroi,BE,BE-WHT
+Grâce-Hollogne,BE,BE-WLG
+Oostende,BE,BE-VWV
+Burgas,BG,BG-02
+Plovdiv,BG,BG-16
+Sofia,BG,BG-22
+Varna,BG,BG-03
+Brest,BY,BY-BR
+Gomel,BY,BY-HO
+Minsk,BY,BY-MI
+Mogilev,BY,BY-MA
+Geneva,CH,CH-GE
+Agno,CH,CH-TI
+Bern,CH,CH-BE
+Zurich,CH,CH-ZH
+St. Gallen,CH,CH-SG
+České Budějovice,CZ,CZ-JC
+Karlovy Vary,CZ,CZ-KA
+Mošnov,CZ,CZ-MO
+Pardubice,CZ,CZ-PA
+Prague,CZ,CZ-PR
+Brno,CZ,CZ-JM
+Zirchow,DE,DE-MV
+Berlin,DE,DE-BR
+Dresden,DE,DE-SN
+Erfurt,DE,DE-TH
+Frankfurt am Main,DE,DE-HE
+Greven,DE,DE-NW
+Hamburg,DE,DE-HH
+Köln (Cologne),DE,DE-NW
+Düsseldorf,DE,DE-NW
+Munich,DE,DE-BY
+Nuremberg,DE,DE-BY
+Schkeuditz,DE,DE-SN
+Saarbrücken,DE,DE-SL
+Stuttgart,DE,DE-BW
+Hannover,DE,DE-NI
+Bremen,DE,DE-HB
+Frankfurt am Main (Lautzenhausen),DE,DE-RP
+Mannheim,DE,DE-BW
+Lübeck,DE,DE-SH
+Memmingen,DE,DE-BY
+Büren,DE,DE-NW
+Weeze,DE,DE-NW
+Dortmund,DE,DE-NW
+Friedrichshafen,DE,DE-BW
+Rheinmünster,DE,DE-BW
+Calden,DE,DE-HE
+Emden,DE,DE-NI
+Wangerooge,DE,DE-NI
+Juist,DE,DE-NI
+Borkum,DE,DE-NI
+Norddeich,DE,DE-NI
+Norderney,DE,DE-NI
+Baltrum,DE,DE-NI
+Oesterdeichstrich,DE,DE-SH
+Helgoland,DE,DE-SH
+Harlesiel,DE,DE-NI
+Sylt,DE,DE-SH
+Wurster Nordseeküste,DE,DE-NI
+Laage,DE,DE-MV
+Marstal,DK,DK-83
+Aarhus,DK,DK-82
+Anholt,DK,DK-82
+Billund,DK,DK-83
+Copenhagen,DK,DK-84
+Esbjerg,DK,DK-83
+Karup,DK,DK-82
+Læsø,DK,DK-81
+Odense,DK,DK-83
+Roskilde,DK,DK-85
+Rønne,DK,DK-84
+Sønderborg,DK,DK-83
+Svendborg,DK,DK-83
+Aalborg,DK,DK-81
+Kärdla,EE,EE-39
+Kuressaare,EE,EE-74
+Pärnu,EE,EE-67
+Ringsu,EE,EE-74
+Tallinn,EE,EE-37
+Tartu,EE,EE-7B
+Alicante,ES,ES-VC
+Almería,ES,ES-AN
+Ranón,ES,ES-AS
+Córdoba,ES,ES-AN
+Bilbao,ES,ES-PV
+Barcelona,ES,ES-CT
+Badajoz,ES,ES-EX
+Castellón de la Plana,ES,ES-VC
+Culleredo,ES,ES-GA
+Lleida,ES,ES-CT
+Girona,ES,ES-CT
+Granada,ES,ES-AN
+Ibiza (Eivissa),ES,ES-IB
+Jerez de la Frontera,ES,ES-AN
+La Virgen del Camino,ES,ES-CL
+Madrid,ES,ES-MD
+Málaga,ES,ES-AN
+Mahón (Maó),ES,ES-IB
+Corvera,ES,ES-MC
+Palma de Mallorca,ES,ES-IB
+Pamplona,ES,ES-NC
+Logroño,ES,ES-RI
+Reus,ES,ES-CT
+Salamanca,ES,ES-CL
+Hondarribia,ES,ES-PV
+Santiago de Compostela,ES,ES-GA
+La Seu d'Urgell Pyrenees and Andorra,ES,ES-CT
+Valencia,ES,ES-VC
+Valladolid,ES,ES-CL
+Alava,ES,ES-PV
+Vigo,ES,ES-GA
+Santander,ES,ES-CB
+Zaragoza,ES,ES-AR
+Seville,ES,ES-AN
+Enontekio,FI,FI-10
+Helsinki (Vantaa),FI,FI-18
+Ivalo,FI,FI-10
+Joensuu,FI,FI-13
+Jyväskylän Maalaiskunta,FI,FI-08
+Kemi / Tornio,FI,FI-10
+Kajaani,FI,FI-05
+Kokkola / Kruunupyy,FI,FI-07
+Kuusamo,FI,FI-14
+Kittilä,FI,FI-10
+Kuopio / Siilinjärvi,FI,FI-15
+Lappeenranta,FI,FI-02
+Mariehamn,FI,FI-01
+Oulu / Oulunsalo,FI,FI-14
+Pori,FI,FI-17
+Rovaniemi,FI,FI-10
+Savonlinna,FI,FI-04
+Tampere / Pirkkala,FI,FI-11
+Turku,FI,FI-19
+Vaasa,FI,FI-12
+Vágar,FO,FO-U-A
+Bordeaux,FR,FR-NAQ
+Bergerac,FR,FR-NAQ
+La Rochelle,FR,FR-NAQ
+Poitiers/Biard,FR,FR-NAQ
+Limoges/Bellegarde,FR,FR-NAQ
+Toulouse/Blagnac,FR,FR-OCC
+Pau/Pyrénées (Uzein),FR,FR-NAQ
+Tarbes/Lourdes/Pyrénées,FR,FR-OCC
+Biarritz,FR,FR-NAQ
+Castres,FR,FR-OCC
+Rodez/Marcillac,FR,FR-OCC
+Ushant,FR,FR-BRE
+Dole,FR,FR-BFC
+"Chaspuzac, Haute-Loire",FR,FR-ARA
+Goin,FR,FR-GES
+Bastia,FR,FR-COR
+Calvi,FR,FR-COR
+Figari,FR,FR-COR
+Ajaccio,FR,FR-COR
+Chambéry,FR,FR-ARA
+Clermont-Ferrand,FR,FR-ARA
+"Colombier-Saugnieu, Rhône",FR,FR-ARA
+Annecy,FR,FR-ARA
+Grenoble,FR,FR-ARA
+Aurillac,FR,FR-ARA
+Carcassonne,FR,FR-OCC
+"Marignane, Bouches-du-Rhône",FR,FR-PAC
+"Nice, Alpes-Maritimes",FR,FR-PAC
+Perpignan/Rivesaltes,FR,FR-OCC
+Montpellier/Méditerranée,FR,FR-OCC
+Béziers,FR,FR-OCC
+Avignon,FR,FR-PAC
+Beauvais,FR,FR-HDF
+Chalons en Champagne,FR,FR-GES
+"Tours, Indre-et-Loire",FR,FR-CVL
+"Paris (Roissy-en-France, Val-d'Oise)",FR,FR-IDF
+"Paris (Orly, Val-de-Marne)",FR,FR-IDF
+Lesquin,FR,FR-HDF
+Brest,FR,FR-BRE
+Deauville,FR,FR-NOR
+Caen,FR,FR-NOR
+"Saint-Jacques-de-la-Lande, Ille-et-Vilaine",FR,FR-BRE
+Nantes,FR,FR-PDL
+Bâle / Mulhouse,FR,FR-GES
+Brive,FR,FR-NAQ
+Strasbourg,FR,FR-GES
+"Hyères, Var",FR,FR-PAC
+Nîmes/Garons,FR,FR-OCC
+Saint-Tropez,FR,FR-PAC
+Belfast,GB,GB-NIR
+"Derry, Derry and Strabane",GB,GB-NIR
+"Birmingham, West Midlands",GB,GB-ENG
+"Manchester, Greater Manchester",GB,GB-ENG
+Campbeltown,GB,GB-SCT
+Eday,GB,GB-SCT
+Fair Isle,GB,GB-SCT
+Coll Island,GB,GB-SCT
+North Ronaldsay,GB,GB-SCT
+North Connel,GB,GB-SCT
+"Papa Westray, Orkney Islands",GB,GB-SCT
+Stronsay,GB,GB-SCT
+Sanday,GB,GB-SCT
+"Lerwick, Shetland Islands",GB,GB-SCT
+"Westray, Orkney Islands",GB,GB-SCT
+Colonsay,GB,GB-SCT
+Cardiff,GB,GB-WLS
+Bristol,GB,GB-ENG
+Liverpool,GB,GB-ENG
+"Luton, Luton",GB,GB-ENG
+"Land's End, Cornwall",GB,GB-ENG
+"St. Mary's, Isles of Scilly",GB,GB-ENG
+Bournemouth,GB,GB-ENG
+Southampton,GB,GB-ENG
+Newquay,GB,GB-ENG
+London,GB,GB-ENG
+"Southend-on-Sea, Essex",GB,GB-ENG
+"Grimsby, Lincolnshire",GB,GB-ENG
+"Leeds, West Yorkshire",GB,GB-ENG
+"Newcastle upon Tyne, Tyne and Wear",GB,GB-ENG
+"Darlington, Durham",GB,GB-ENG
+"Nottingham, Leicestershire",GB,GB-ENG
+"Kirkwall, Orkney Islands",GB,GB-SCT
+"Lerwick, Shetland",GB,GB-SCT
+Wick,GB,GB-SCT
+Aberdeen,GB,GB-SCT
+"Inverness, Highland",GB,GB-SCT
+Glasgow,GB,GB-SCT
+"Ingliston, Edinburgh",GB,GB-SCT
+"Isle of Islay, Argyll and Bute",GB,GB-SCT
+"Prestwick, South Ayrshire",GB,GB-SCT
+"Balivanich, Eilean Siar",GB,GB-SCT
+Dundee,GB,GB-SCT
+"Stornoway, Western Isles",GB,GB-SCT
+"Eoligarry, Eilean Siar",GB,GB-SCT
+"Balemartine, Argyll and Bute",GB,GB-SCT
+"Norwich, Norfolk",GB,GB-ENG
+"London, Essex",GB,GB-ENG
+"Exeter, Devon",GB,GB-ENG
+Saint Anne,GG,GG-A
+Saint Peter Port,GG,GG-G
+Gibraltar,GI,GI-U-A
+Alexandroupolis,GR,GR-A
+Spata-Artemida,GR,GR-I
+Nea Anchialos,GR,GR-E
+Chios Island,GR,GR-K
+Ikaria Island,GR,GR-K
+Ioannina,GR,GR-D
+Heraklion,GR,GR-M
+Argos Orestiko,GR,GR-C
+Kithira Island,GR,GR-I
+Kalamata,GR,GR-J
+Karpathos Island,GR,GR-L
+Kerkyra (Corfu),GR,GR-F
+Kasos Island,GR,GR-L
+Kavala,GR,GR-A
+Kalymnos Island,GR,GR-L
+Kozani,GR,GR-C
+Leros Island,GR,GR-L
+Limnos Island,GR,GR-K
+Mykonos,GR,GR-L
+Milos Island,GR,GR-L
+Mytilene,GR,GR-K
+Naxos,GR,GR-L
+Paros,GR,GR-L
+Astypalaia Island,GR,GR-L
+Preveza,GR,GR-D
+Patras,GR,GR-G
+Souda,GR,GR-M
+Skiathos,GR,GR-E
+Samos Island,GR,GR-K
+Syros Island,GR,GR-L
+Santorini Island,GR,GR-L
+Crete Island,GR,GR-M
+Skiros Island,GR,GR-H
+Thessaloniki,GR,GR-B
+Dubrovnik,HR,HR-19
+Osijek(Klisa),HR,HR-14
+Pula,HR,HR-18
+Rijeka(Omišalj),HR,HR-08
+Gornji Humac,HR,HR-17
+Split,HR,HR-17
+Velika Gorica,HR,HR-01
+Zadar,HR,HR-13
+Budapest,HU,HU-BU
+Debrecen,HU,HU-HB
+Pécs,HU,HU-BA
+Győr,HU,HU-GS
+Sármellék,HU,HU-ZA
+Inverin,IE,IE-G
+Cork,IE,IE-CO
+Donegal,IE,IE-DL
+Dublin,IE,IE-D
+Inis Mór,IE,IE-G
+Inis Oírr,IE,IE-G
+Charlestown,IE,IE-MO
+Farranfore,IE,IE-KY
+Inis Meáin,IE,IE-G
+Shannon,IE,IE-CE
+"Castletown, Rushen",IM,IM-U-A
+Akureyri,IS,IS-6
+Egilsstaðir,IS,IS-7
+Grímsey/Sandvík,IS,IS-6
+Höfn,IS,IS-8
+Ísafjörður,IS,IS-4
+Reykjavík,IS,IS-2
+Reykjavík,IS,IS-1
+Þórshöfn,IS,IS-6
+Vopnafjörður,IS,IS-7
+Isola di Capo Rizzuto (KR),IT,IT-78
+Bari,IT,IT-75
+Foggia (FG),IT,IT-75
+Pescara,IT,IT-65
+Brindisi,IT,IT-75
+Lamezia Terme (CZ),IT,IT-78
+Comiso,IT,IT-82
+Catania,IT,IT-82
+Lampedusa,IT,IT-82
+Pantelleria (TP),IT,IT-82
+Palermo,IT,IT-82
+Reggio Calabria,IT,IT-78
+Trapani (TP),IT,IT-82
+Trento (TN),IT,IT-32
+Alghero,IT,IT-88
+Cagliari,IT,IT-88
+Olbia (SS),IT,IT-88
+Ferno (VA),IT,IT-25
+Orio al Serio (BG),IT,IT-25
+Caselle Torinese (TO),IT,IT-21
+Genova (GE),IT,IT-42
+Segrate (MI),IT,IT-25
+Parma (PR),IT,IT-45
+Levaldigi (CN),IT,IT-21
+Bolzano (BZ),IT,IT-32
+Bologna,IT,IT-45
+Treviso (TV),IT,IT-34
+Forlì (FC),IT,IT-45
+Montichiari (BS),IT,IT-25
+Ronchi dei Legionari/Trieste,IT,IT-36
+Rimini (RN),IT,IT-45
+Caselle (VR),IT,IT-34
+Falconara Marittima (AN),IT,IT-57
+Venezia (VE),IT,IT-34
+Rome,IT,IT-62
+Salerno,IT,IT-72
+Campo nell'Elba (LI),IT,IT-52
+Napoli,IT,IT-72
+Pisa (PI),IT,IT-52
+Firenze (FI),IT,IT-52
+Perugia (PG),IT,IT-55
+St. Peter,JE,JE-U-A
+Kaunas,LT,LT-KU
+Palanga,LT,LT-KL
+Vilnius,LT,LT-VL
+Luxembourg,LU,LU-L
+Riga,LV,LV-062
+Chişinău,MD,MD-CU
+Podgorica,ME,ME-16
+Tivat,ME,ME-19
+Ohrid,MK,MK-003
+Ilinden,MK,MK-008
+Valletta,MT,MT-25
+Amsterdam,NL,NL-NH
+Maastricht,NL,NL-LI
+Eindhoven,NL,NL-NB
+Groningen,NL,NL-DR
+Rotterdam,NL,NL-ZH
+Ålesund,NO,NO-15
+Andenes,NO,NO-18
+Alta,NO,NO-56
+Førde,NO,NO-46
+Brønnøy,NO,NO-18
+Bodø,NO,NO-18
+Bergen,NO,NO-46
+Båtsfjord,NO,NO-56
+Berlevåg,NO,NO-56
+Kristiansand(Kjevik),NO,NO-42
+Målselv,NO,NO-55
+Evenes,NO,NO-18
+Florø,NO,NO-46
+Oslo (Gardermoen),NO,NO-32
+Karmøy,NO,NO-11
+Hammerfest,NO,NO-56
+Hasvik,NO,NO-56
+Honningsvåg,NO,NO-56
+Kvernberget,NO,NO-15
+Kirkenes,NO,NO-56
+Leknes,NO,NO-18
+Mehamn,NO,NO-56
+Årø,NO,NO-15
+Mosjøen,NO,NO-18
+Lakselv,NO,NO-56
+Namsos,NO,NO-50
+Ørland,NO,NO-50
+Ørsta,NO,NO-15
+Mo i Rana,NO,NO-18
+Rørvik,NO,NO-50
+Røros,NO,NO-50
+Røst,NO,NO-18
+Longyearbyen,NO,NO-21
+Sandane,NO,NO-46
+Sogndal,NO,NO-46
+Svolvær,NO,NO-18
+Hadsel,NO,NO-18
+Leirvik,NO,NO-46
+Sørkjosen,NO,NO-55
+Vardø,NO,NO-56
+Alstahaug,NO,NO-18
+Tromsø,NO,NO-55
+Sandefjord(Torp),NO,NO-39
+Trondheim,NO,NO-50
+Vadsø,NO,NO-56
+Stavanger,NO,NO-11
+Bydgoszcz,PL,PL-KP
+Gdańsk,PL,PL-PM
+Balice,PL,PL-MA
+Katowice,PL,PL-SL
+Lublin,PL,PL-LU
+Łódź,PL,PL-LD
+Nowy Dwór Mazowiecki,PL,PL-MZ
+Poznań,PL,PL-WP
+Radom,PL,PL-MZ
+Jasionka,PL,PL-PK
+Szczecin(Glewice),PL,PL-ZP
+Szymany,PL,PL-WN
+Warsaw,PL,PL-MZ
+Wrocław,PL,PL-DS
+Nowe Kramsko,PL,PL-LB
+Vila do Porto,PT,PT-20
+Bragança,PT,PT-04
+Corvo,PT,PT-20
+Cascais,PT,PT-11
+Santa Cruz das Flores,PT,PT-20
+Faro,PT,PT-08
+Santa Cruz da Graciosa,PT,PT-20
+Horta,PT,PT-20
+Praia da Vitória,PT,PT-20
+Funchal,PT,PT-30
+Ponta Delgada,PT,PT-20
+Pico Island,PT,PT-20
+Portimão,PT,PT-08
+Porto,PT,PT-13
+Vila Baleira,PT,PT-30
+Lisbon,PT,PT-11
+Velas,PT,PT-20
+Vila Real,PT,PT-17
+Viseu,PT,PT-18
+Arad,RO,RO-AR
+Bacău,RO,RO-BC
+Tăuții-Măgherăuș,RO,RO-MM
+Bucharest,RO,RO-B
+Brașov (Ghimbav),RO,RO-BV
+Constanța,RO,RO-CT
+Cluj-Napoca,RO,RO-CJ
+Craiova,RO,RO-DJ
+Iaşi,RO,RO-IS
+Oradea,RO,RO-BH
+Otopeni,RO,RO-IF
+Sibiu,RO,RO-SB
+Satu Mare,RO,RO-SM
+Suceava,RO,RO-SV
+Recea,RO,RO-MS
+Timişoara,RO,RO-TM
+Belgrade,RS,RS-00
+Kraljevo,RS,RS-18
+Niš,RS,RS-20
+Archangelsk,RU,RU-ARK
+Leshukonskoye,RU,RU-ARK
+Naryan Mar,RU,RU-NEN
+Amderma,RU,RU-NEN
+Kotlas,RU,RU-ARK
+St. Petersburg,RU,RU-SPE
+Murmansk,RU,RU-MUR
+Pskov,RU,RU-PSK
+Petrozavodsk,RU,RU-KR
+Cherepovets,RU,RU-VLG
+Velikiy Ustyug,RU,RU-VLG
+Kaliningrad,RU,RU-KGD
+Novosibirsk,RU,RU-NVS
+Gelendzhik,RU,RU-KDA
+Krasnodar,RU,RU-KDA
+Mineralnyye Vody,RU,RU-STA
+Nalchik,RU,RU-KB
+Beslan,RU,RU-SE
+Stavropol,RU,RU-STA
+Sochi,RU,RU-KDA
+Elista,RU,RU-KL
+Volgograd,RU,RU-VGG
+Nyagan,RU,RU-KHM
+Kirov,RU,RU-KIR
+Kostroma,RU,RU-KOS
+Ivanovo,RU,RU-IVA
+Moscow,RU,RU-MOS
+Tunoshna,RU,RU-YAR
+Voronezh,RU,RU-VOR
+Moscow,RU,RU-MOW
+Pechora,RU,RU-KO
+Syktyvkar,RU,RU-KO
+Nizhny Novgorod,RU,RU-NIZ
+Cheboksary,RU,RU-CU
+Ulyanovsk,RU,RU-ULY
+Saransk,RU,RU-MO
+Balakovo,RU,RU-SAR
+Saratov,RU,RU-SAR
+Ufa,RU,RU-BA
+Samara,RU,RU-SAM
+Ronneby,SE,SE-K
+Göteborg,SE,SE-Q
+Jönköping,SE,SE-F
+Trollhättan,SE,SE-Q
+Mora,SE,SE-W
+Nyköping,SE,SE-D
+Malung-Sälen,SE,SE-W
+Kalmar,SE,SE-H
+Malmö,SE,SE-M
+Halmstad,SE,SE-N
+Växjö,SE,SE-G
+Sveg,SE,SE-Z
+Gällivare,SE,SE-BD
+Nyland,SE,SE-Y
+Lycksele,SE,SE-AC
+Sundsvall/ Härnösand,SE,SE-Y
+Örnsköldsvik,SE,SE-Y
+Kiruna,SE,SE-BD
+Skellefteå,SE,SE-AC
+Umeå,SE,SE-AC
+Vilhelmina,SE,SE-AC
+Arvidsjaur,SE,SE-BD
+Östersund,SE,SE-Z
+Örebro,SE,SE-T
+Råda,SE,SE-S
+Karlstad,SE,SE-S
+Stockholm / Västerås,SE,SE-U
+Luleå,SE,SE-BD
+Stockholm,SE,SE-AB
+Borlange,SE,SE-W
+Linköping,SE,SE-E
+Norrköping,SE,SE-E
+Torsby,SE,SE-S
+Visby,SE,SE-I
+Ängelholm,SE,SE-M
+Pajala,SE,SE-BD
+Hemavan,SE,SE-AC
+Zgornji Brnik,SI,SI-012
+Maribor,SI,SI-160
+Bratislava,SK,SK-BL
+Košice,SK,SK-KI
+Sliač,SK,SK-BC
+Poprad,SK,SK-PV
+Çorlu,TR,TR-59
+Istanbul,TR,TR-34
+Prishtina,XK,XK-01

@@ -30,3 +30,9 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - Se normalizan los códigos ICAO y se conserva una fila por cada código válido de cuatro letras.
 - El catálogo resultante contiene 568 aeropuertos de 45 países y se guarda en `data/airports_europe.csv`.
 - El registro `logs/cleaned_airports.log` recoge los 85.829 descartes y el desglose de los aeropuertos conservados por tipo.
+
+### Generación del catálogo de ciudades
+
+- El script `tools/cities_dataset.py` extrae de `data/airports_europe.csv` los municipios y sus códigos de país y región.
+- Se descartan los municipios sin nombre y se conserva una fila por combinación de municipio, país y región.
+- El catálogo resultante contiene 560 combinaciones únicas y se guarda en `data/cities_europe.csv`.
