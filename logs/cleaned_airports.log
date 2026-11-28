@@ -1,0 +1,9 @@
+Aeropuertos originales: 86397
+Aeropuertos filtrados: 568
+Aeropuertos descartados: 85829
+Países: 45
+type
+medium_airport    256
+large_airport     252
+small_airport      60
+Name: count, dtype: int64

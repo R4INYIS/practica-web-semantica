@@ -23,3 +23,10 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - Se conservan los modelos comerciales de pasajeros de las categorías regional, fuselaje estrecho y fuselaje ancho.
 - Si varios modelos comparten código de tipo, se conserva el de mayor capacidad.
 - A partir de 3.741 registros se obtienen 244 tipos únicos, guardados en `data/aircrafts.csv`.
+
+### Limpieza del catálogo de aeropuertos
+
+- El script `tools/clean_airports.py` conserva los aeropuertos europeos pequeños, medianos y grandes con servicio regular.
+- Se normalizan los códigos ICAO y se conserva una fila por cada código válido de cuatro letras.
+- El catálogo resultante contiene 568 aeropuertos de 45 países y se guarda en `data/airports_europe.csv`.
+- El registro `logs/cleaned_airports.log` recoge los 85.829 descartes y el desglose de los aeropuertos conservados por tipo.
