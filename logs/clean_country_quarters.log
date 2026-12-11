@@ -1,0 +1,10 @@
+Trimestres seleccionados: 2025-Q1, 2025-Q3
+gdp_real_quarters.csv: 176 registros leídos, 72 tras la limpieza
+  Descartados: 88 de otros trimestres, 14 sin país en el catálogo y 2 sin OBS_VALUE
+population_quarters.csv: 280 registros leídos, 66 tras la limpieza
+  Descartados: 200 de otros trimestres, 14 sin país en el catálogo y 0 sin OBS_VALUE
+Países con datos en ambos CSV: 33
+gdp_quarters.csv: 6 descartados por falta de datos en el otro CSV
+  66 registros guardados en data/gdp_quarters.csv
+population_quarters.csv: 0 descartados por falta de datos en el otro CSV
+  66 registros guardados en data/population_quarters.csv

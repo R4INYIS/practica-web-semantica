@@ -43,3 +43,10 @@ Proyecto universitario UPM centrado en la construcción de un grafo de conocimie
 - Se guardan 12 CSV mensuales y el catálogo `routes_europe_2025.csv` en `data/flights_europe_2025/`.
 - Se conservan 4.344.736 vuelos y 36.327 rutas únicas. Se descartan 1.234.024 vuelos y 50.601 rutas.
 - El registro `logs/filtered_european_flights.log` recoge los recuentos por mes y los totales.
+
+### Limpieza de datos trimestrales de PIB y población
+
+- Los datos de Eurostat se leen de `data/original_datasets/gdp_real_quarters.csv` y `data/original_datasets/population_quarters.csv`.
+- El script `tools/clean_country_quarters.py` selecciona `2025-Q1` y `2025-Q3`, descarta los agregados y los valores ausentes y conserva los países de `data/cities_europe.csv` con datos en ambos archivos.
+- El PIB real se expresa en euros encadenados con referencia a 2020 y la población en personas.
+- `data/gdp_quarters.csv` y `data/population_quarters.csv` contienen 66 observaciones cada uno, correspondientes a 33 países. El registro `logs/clean_country_quarters.log` detalla los descartes.
