@@ -1,26 +1,21 @@
-flight_list_202501.parquet 335294 vuelos, 700794 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202502.parquet 361682 vuelos, 704659 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202503.parquet 423943 vuelos, 812089 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202504.parquet 460108 vuelos, 891867 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202505.parquet 511599 vuelos, 1006568 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202506.parquet 557455 vuelos, 1017016 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202507.parquet 562616 vuelos, 1099739 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202508.parquet 535215 vuelos, 1038502 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202509.parquet 535738 vuelos, 1001045 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202510.parquet 488094 vuelos, 920872 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202511.parquet 394227 vuelos, 740488 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-flight_list_202512.parquet 412789 vuelos, 754694 registros descartados
-['id', 'dof', 'adep', 'ades', 'typecode']
-Total de rutas únicas: 86928
-Total de registros descartados: 10688333
+flight_list_202501.parquet: 1036088 vuelos leídos, 281002 conservados
+flight_list_202502.parquet: 1066341 vuelos leídos, 297916 conservados
+flight_list_202503.parquet: 1236032 vuelos leídos, 332759 conservados
+flight_list_202504.parquet: 1351975 vuelos leídos, 0 conservados
+flight_list_202505.parquet: 1518167 vuelos leídos, 0 conservados
+flight_list_202506.parquet: 1574471 vuelos leídos, 0 conservados
+flight_list_202507.parquet: 1662355 vuelos leídos, 419474 conservados
+flight_list_202508.parquet: 1573717 vuelos leídos, 394417 conservados
+flight_list_202509.parquet: 1536783 vuelos leídos, 402637 conservados
+flight_list_202510.parquet: 1408966 vuelos leídos, 0 conservados
+flight_list_202511.parquet: 1134715 vuelos leídos, 0 conservados
+flight_list_202512.parquet: 1167483 vuelos leídos, 0 conservados
+Total de vuelos leídos: 16267093
+Total de vuelos conservados: 2128205
+Total de vuelos descartados: 14138888
+  sin fecha válida: 0
+  fuera de Q1 y Q3: 8155777
+  sin aeropuerto de origen o destino: 5356828
+  con el mismo aeropuerto de origen y destino: 0
+  con algún aeropuerto fuera del catálogo europeo: 626283
+Total de rutas únicas: 29566

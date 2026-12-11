@@ -1,6 +1,6 @@
 # Práctica de Web Semántica
 
-Proyecto universitario UPM centrado en la construcción de un grafo de conocimiento RDF sobre el tráfico aéreo europeo durante 2025. Integra datasets de OurAirports, EUROCONTROL y Aircraft Engines Database para representar aeropuertos, ciudades, rutas, vuelos y modelos de aeronaves. Las rutas se generan a partir de los vuelos y se estima el número de pasajeros según la capacidad de cada modelo. El grafo permitirá analizar la conectividad aérea mediante consultas SPARQL.
+Proyecto universitario UPM centrado en la construcción de un grafo de conocimiento RDF sobre el tráfico aéreo europeo durante el primer y el tercer trimestre de 2025. Integra datasets de OurAirports, EUROCONTROL y Aircraft Engines Database para representar aeropuertos, ciudades, rutas, vuelos y modelos de aeronaves. Las rutas se generan a partir de los vuelos y se estima el número de pasajeros según la capacidad de cada modelo. El grafo permitirá analizar la conectividad aérea mediante consultas SPARQL.
 
 ## Organización del repositorio
 
@@ -16,13 +16,6 @@ Los scripts se ejecutan desde la raíz del repositorio.
 - Se incorporan los 12 archivos mensuales de la lista de vuelos de EUROCONTROL, de enero a diciembre de 2025.
 - Los archivos originales se guardan en formato Parquet en `data/original_datasets/flights/`.
 - El script `tools/cleaning/download_flights_datasets.py` automatiza la descarga.
-
-### Filtrado y conversión de vuelos
-
-- El script `tools/cleaning/filter_flights.py` descarta los vuelos sin aeropuerto de origen o destino y los que tienen el mismo aeropuerto en ambos campos.
-- Los vuelos conservados se exportan a 12 CSV mensuales en `data/flights/`.
-- Se guardan 86.928 rutas únicas por origen y destino en `data/flights/routes_2025.csv`.
-- El registro `logs/cleaning/filtered_flights.log` recoge los descartes por mes y el total de 10.688.333.
 
 ### Limpieza del catálogo de aeronaves
 
@@ -44,12 +37,14 @@ Los scripts se ejecutan desde la raíz del repositorio.
 - Se descartan los municipios sin nombre y se conserva una fila por combinación de municipio, país y región.
 - El catálogo resultante contiene 560 combinaciones únicas y se guarda en `data/cities_europe.csv`.
 
-### Filtrado de vuelos por aeropuertos europeos
+### Filtrado de vuelos y rutas europeas de Q1 y Q3
 
-- El script `tools/cleaning/filter_european_flights.py` normaliza los códigos de origen y destino y conserva los vuelos cuyos dos aeropuertos figuran en `data/airports_europe.csv`.
-- Se guardan 12 CSV mensuales y el catálogo `routes_europe_2025.csv` en `data/flights_europe_2025/`.
-- Se conservan 4.344.736 vuelos y 36.327 rutas únicas. Se descartan 1.234.024 vuelos y 50.601 rutas.
-- El registro `logs/cleaning/filtered_european_flights.log` recoge los recuentos por mes y los totales.
+- El script `tools/cleaning/filter_flights.py` lee los Parquet originales y selecciona los vuelos de enero a marzo y de julio a septiembre de 2025 con dos aeropuertos distintos del catálogo `data/airports_europe.csv`.
+- Se conserva el identificador original como texto y se normaliza la fecha del vuelo al formato `AAAA-MM-DD`.
+- La entrada para RDF está en `data/flights_europe_2025/`, con seis CSV mensuales que suman 2.128.205 vuelos y el archivo `routes_europe_2025.csv` con 29.566 rutas únicas por origen y destino.
+- El registro `logs/cleaning/filtered_flights.log` recoge los recuentos por archivo y el desglose de los 14.138.888 descartes de los Parquet originales.
+
+`data/flights/` conserva la exportación anual histórica.
 
 ### Limpieza de datos trimestrales de PIB y población
 
